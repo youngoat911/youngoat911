@@ -126,7 +126,7 @@
     </tr>
     <tr>
       <td valign="top">
-        <a href="https://github.com/youngoat911/karrr"><b>KarkhanaX</b></a> &nbsp;<kbd>Manufacturing · E-Commerce</kbd> &nbsp;·&nbsp; <a href="https://photowalagift.online"><samp>live ↗</samp></a>
+        <a href="https://github.com/youngoat911/karrr"><b>KarkhanaX</b></a> <a href="https://karkhanax.in"><samp>live ↗</samp></a>
         <sub><kbd>Manufacturing</kbd></sub>
       </td>
       <td valign="top">
