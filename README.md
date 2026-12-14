@@ -30,6 +30,31 @@
 
 ---
 
+## Recent Engineering Activity
+
+<!-- GIT-LOG:START -->
+```diff
+@@ youngoat911 · git log --oneline --graph --all · last 8 events @@
++ * 21def89 (youngoat911)    Update live link and formatting in README.md             1 week ago
+  |
++ * e261b7d (youngoat911)    Update README.md                                         1 week ago
+  |
++ * 4ec1268 (youngoat911)    Update README.md                                         1 week ago
+  |
++ * df38010 (youngoat-agent) docs: document Google Ads and Meta Lead Ads integration  1 week ago
+  |
++ * 8f6001a (youngoat-agent) docs: add architecture diagrams to README                1 week ago
+  |
++ * 7cbe695 (youngoat-agent) chore: scaffold src folder structure                     1 week ago
+  |
++ * e8ab819 (youngoat-agent) docs: update README to match the implementation          1 week ago
+  |
++ * 2d45992 (Tman)           fix: build and test on macOS                             1 week ago
+```
+<!-- GIT-LOG:END -->
+
+---
+
 ### Featured Work
 
 #### [PhotowalaGift](https://github.com/youngoat911/Photowalagift) &nbsp;<kbd>Production · E-Commerce</kbd> &nbsp;[<samp>live ↗</samp>](https://photowalagift.online)
