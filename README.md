@@ -1,7 +1,7 @@
 <div align="left">
 
 <a href="https://github.com/youngoat911">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=360&lines=Ankit+Kumar" alt="Ankit Kumar" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=320&lines=Ankit+Kumar" alt="Ankit Kumar" />
 </a>
 
 <p><b>B.Tech @ IIT Jodhpur</b> &nbsp;·&nbsp; Building production web platforms, developer tools, and Linux system software.</p>
@@ -18,124 +18,64 @@
 
 ---
 
+### Commit Galaxy
+
+<p align="center">
+  <a href="https://github.com/youngoat911">
+    <img src="https://raw.githubusercontent.com/youngoat911/youngoat911/output/galaxy.svg" width="100%" alt="Contribution galaxy: every day of the last year is a star on a rotating spiral arm, brighter stars mean more commits, and the best day goes supernova" />
+  </a>
+</p>
+
+<p align="center"><sub>Each star is one day of the last year. The core is a year ago and the rim is today. Brighter stars mean more commits, and the best day goes <b>supernova</b>. Rebuilt twice a day by a GitHub Action.</sub></p>
+
+---
+
 ### Featured Work
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p>
-        <a href="https://github.com/youngoat911/Photowalagift"><b>PhotowalaGift</b></a> &nbsp;<kbd>Production · E-Commerce</kbd> &nbsp;·&nbsp; <a href="https://photowalagift.online"><samp>live ↗</samp></a>
-      </p>
-      <p>
-        End-to-end personalized gifting and trophy marketplace. Handles custom product configuration, customer image uploads, checkout, and order fulfillment through an admin dashboard.
-      </p>
-      <sub><samp>React · Vite · Node.js · PostgreSQL · Prisma · Razorpay · Cloudinary</samp></sub>
-    </td>
-    <td width="50%" valign="top">
-      <p>
-        <a href="https://github.com/devlup-labs/CogniOS"><b>CogniOS</b></a> &nbsp;<kbd>Linux · Observability</kbd>
-      </p>
-      <p>
-        User-space Linux telemetry, workload prioritization, and crash-forensics platform. Built the <b>BlackBox</b> 30-minute circular SQLite WAL flight recorder, T-minus anomaly replay, <code>notify-send</code> alerts, and systemd installer.
-      </p>
-      <sub><samp>Python · Linux /proc & PSI · SQLite WAL · XGBoost · Groq · systemd</samp></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p>
-        <a href="https://github.com/youngoat911/BrinX-new"><b>BrinX</b></a> &nbsp;<kbd>Campus Marketplace</kbd>
-      </p>
-      <p>
-        Peer-to-peer campus task exchange for IIT Jodhpur students. Features IITJ email and roll-number verification, reverse-auction bidding, SOS urgent tasks, skill-gate quizzes, proof-of-completion escrow, and reputation decay.
-      </p>
-      <sub><samp>Node.js · Express · MongoDB · JWT · Google OAuth · Nodemailer</samp></sub>
-    </td>
-    <td width="50%" valign="top">
-      <p>
-        <a href="https://github.com/youngoat911/WhatChat"><b>WhatChat</b></a> &nbsp;<kbd>Real-Time Web</kbd>
-      </p>
-      <p>
-        Multi-room real-time chat application built over WebSockets. Supports room-based instant messaging, live participant rosters, automatic scroll-to-latest, and an animated React interface.
-      </p>
-      <sub><samp>React · Vite · Node.js · Express · Socket.IO · Tailwind CSS</samp></sub>
-    </td>
-  </tr>
-</table>
+#### [PhotowalaGift](https://github.com/youngoat911/Photowalagift) &nbsp;<kbd>Production · E-Commerce</kbd> &nbsp;[<samp>live ↗</samp>](https://photowalagift.online)
+
+End-to-end personalized gifting and trophy marketplace. Handles custom product configuration, customer image uploads, checkout, and order fulfillment through an admin dashboard.
+
+<sub><samp>React · Vite · Node.js · PostgreSQL · Prisma · Razorpay · Cloudinary</samp></sub>
+
+#### [CogniOS](https://github.com/devlup-labs/CogniOS) &nbsp;<kbd>Linux · Observability</kbd>
+
+User-space Linux telemetry, workload prioritization, and crash-forensics platform. Built the **BlackBox** 30-minute circular SQLite WAL flight recorder, T-minus anomaly replay, `notify-send` alerts, and systemd installer.
+
+<sub><samp>Python · Linux /proc & PSI · SQLite WAL · XGBoost · Groq · systemd</samp></sub>
+
+#### [BrinX](https://github.com/youngoat911/BrinX-new) &nbsp;<kbd>Campus Marketplace</kbd>
+
+Peer-to-peer campus task exchange for IIT Jodhpur students. Features IITJ email and roll-number verification, reverse-auction bidding, SOS urgent tasks, skill-gate quizzes, proof-of-completion escrow, and reputation decay.
+
+<sub><samp>Node.js · Express · MongoDB · JWT · Google OAuth · Nodemailer</samp></sub>
+
+#### [WhatChat](https://github.com/youngoat911/WhatChat) &nbsp;<kbd>Real-Time Web</kbd>
+
+Multi-room real-time chat application built over WebSockets. Supports room-based instant messaging, live participant rosters, automatic scroll-to-latest, and an animated React interface.
+
+<sub><samp>React · Vite · Node.js · Express · Socket.IO · Tailwind CSS</samp></sub>
 
 ---
 
 ### More Projects
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="24%">Project</th>
-      <th align="left" width="52%">Overview</th>
-      <th align="left" width="24%">Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <a href="https://github.com/youngoat911/Texter"><b>Texter</b></a><br/>
-        <sub><kbd>VS Code Extension</kbd></sub>
-      </td>
-      <td valign="top">
-        Converts scanned and technical PDFs into TXT or Markdown via a hybrid PDF.js and worker-pooled Tesseract OCR pipeline with math/Greek symbol normalization and a side-by-side visual webview.
-      </td>
-      <td valign="top">
-        <sub><samp>TypeScript · VS Code API · PDF.js · Tesseract.js</samp></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <a href="https://github.com/youngoat911/edumeasy_site"><b>EduMEasy</b></a><br/>
-        <sub><kbd>EdTech Commerce</kbd></sub>
-      </td>
-      <td valign="top">
-        B2B/B2C platform supplying Math Labs and Math Kits to schools across India with PASETO v4 local tokens, Valkey rate limiting, structured logging, and Razorpay checkout.
-      </td>
-      <td valign="top">
-        <sub><samp>React 19 · Express · PostgreSQL · Prisma · PASETO</samp></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <a href="https://github.com/youngoat911/summercamp-edumeasy"><b>EduMEasy Camp</b></a><br/>
-        <sub><kbd>Live EdTech</kbd></sub>
-      </td>
-      <td valign="top">
-        Gamified algebra portal for Classes 6–10 featuring Rookie-to-Wizard XP progression, live leaderboards, attendance tracking, and Razorpay camp enrollment.
-      </td>
-      <td valign="top">
-        <sub><samp>React · Vite · Express · MongoDB · PASETO</samp></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <a href="https://github.com/youngoat911/von-neumaan_arch"><b>Von Neumann Arch</b></a><br/>
-        <sub><kbd>3D Visualization</kbd></sub>
-      </td>
-      <td valign="top">
-        Interactive 3D simulation of CPU fetch-decode-execute cycles, bus transfers, and register state transitions with an animated HUD control panel.
-      </td>
-      <td valign="top">
-        <sub><samp>Next.js · TypeScript · Three.js · Zustand</samp></sub>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <a href="https://github.com/youngoat911/karrr"><b>KarkhanaX</b></a> <a href="https://karkhanax.in"><samp>live ↗</samp></a>
-        <sub><kbd>Manufacturing</kbd></sub>
-      </td>
-      <td valign="top">
-        Integrated fabrication and manufacturing support-centre portal for coordinating shop-floor workflows, equipment access, and technical services.
-      </td>
-      <td valign="top">
-        <sub><samp>TypeScript · JavaScript · CSS</samp></sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+- **[Texter](https://github.com/youngoat911/Texter)** &nbsp;<kbd>VS Code Extension</kbd><br/>
+  Converts scanned and technical PDFs into TXT or Markdown via a hybrid PDF.js and worker-pooled Tesseract OCR pipeline with math/Greek symbol normalization and a side-by-side visual webview.<br/>
+  <sub><samp>TypeScript · VS Code API · PDF.js · Tesseract.js</samp></sub>
 
+- **[EduMEasy](https://github.com/youngoat911/edumeasy_site)** &nbsp;<kbd>EdTech Commerce</kbd><br/>
+  B2B/B2C platform supplying Math Labs and Math Kits to schools across India with PASETO v4 local tokens, Valkey rate limiting, structured logging, and Razorpay checkout.<br/>
+  <sub><samp>React 19 · Express · PostgreSQL · Prisma · PASETO</samp></sub>
+
+- **[EduMEasy Camp](https://github.com/youngoat911/summercamp-edumeasy)** &nbsp;<kbd>Live EdTech</kbd><br/>
+  Gamified algebra portal for Classes 6–10 featuring Rookie-to-Wizard XP progression, live leaderboards, attendance tracking, and Razorpay camp enrollment.<br/>
+  <sub><samp>React · Vite · Express · MongoDB · PASETO</samp></sub>
+
+- **[Von Neumann Arch](https://github.com/youngoat911/von-neumaan_arch)** &nbsp;<kbd>3D Visualization</kbd><br/>
+  Interactive 3D simulation of CPU fetch-decode-execute cycles, bus transfers, and register state transitions with an animated HUD control panel.<br/>
+  <sub><samp>Next.js · TypeScript · Three.js · Zustand</samp></sub>
+
+- **[KarkhanaX](https://github.com/youngoat911/karrr)** &nbsp;<kbd>Manufacturing</kbd> &nbsp;[<samp>live ↗</samp>](https://karkhanax.in)<br/>
+  Integrated fabrication and manufacturing support-centre portal for coordinating shop-floor workflows, equipment access, and technical services.<br/>
+  <sub><samp>TypeScript · JavaScript · CSS</samp></sub>
