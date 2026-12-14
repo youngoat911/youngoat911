@@ -22,11 +22,11 @@
 
 <p align="center">
   <a href="https://github.com/youngoat911">
-    <img src="https://raw.githubusercontent.com/youngoat911/youngoat911/output/galaxy.svg" width="100%" alt="Contribution galaxy: every day of the last year is a star on a rotating spiral arm, brighter stars mean more commits, and the best day goes supernova" />
+    <img src="https://raw.githubusercontent.com/youngoat911/youngoat911/output/galaxy.svg" width="100%" alt="Contribution galaxy: every day of the last year is a star on a rotating spiral arm, brighter stars mean more commits, and the best day collapses into a black hole" />
   </a>
 </p>
 
-<p align="center"><sub>Each star is one day of the last year. The core is a year ago and the rim is today. Brighter stars mean more commits, and the best day goes <b>supernova</b>. Rebuilt twice a day by a GitHub Action.</sub></p>
+<p align="center"><sub>Each star is one day of the last year. The core is a year ago and the rim is today. Brighter stars mean more commits, and the best day collapses into a <b>black hole</b>. Rebuilt twice a day by a GitHub Action.</sub></p>
 
 ---
 
