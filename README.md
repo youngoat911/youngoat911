@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=320&lines=Ankit+Kumar" alt="Ankit Kumar" />
 </a>
 
-<p><b>B.Tech @ IIT Jodhpur</b> &nbsp;·&nbsp; Co-founder &amp; CTO, KarkhanaX &nbsp;·&nbsp; Kdenlive contributor</p>
+<p><b>B.Tech @ IIT Jodhpur</b> &nbsp;·&nbsp; KarkhanaX &nbsp;·&nbsp; Kdenlive contributor</p>
 
 <p>
   <a href="https://youngoat.dev"><kbd><img src="https://api.iconify.design/lucide/globe.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> youngoat.dev</kbd></a>&nbsp;
