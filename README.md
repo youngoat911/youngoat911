@@ -7,31 +7,19 @@
 <p><b>B.Tech @ IIT Jodhpur</b> &nbsp;·&nbsp; Co-founder &amp; CTO, KarkhanaX &nbsp;·&nbsp; Kdenlive contributor</p>
 
 <p>
-  <a href="https://youngoat.dev"><kbd><img src="https://api.iconify.design/lucide/globe.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> youngoat.dev</kbd></a>&nbsp;
-  <a href="https://karkhanax.in"><kbd><img src="https://api.iconify.design/lucide/factory.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> karkhanax.in</kbd></a>&nbsp;
-  <a href="https://photowalagift.online"><kbd><img src="https://api.iconify.design/lucide/gift.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> photowalagift.online</kbd></a>&nbsp;
-  <a href="https://invent.kde.org/youngoat"><kbd><img src="https://api.iconify.design/simple-icons/kde.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> KDE Invent</kbd></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ankit-kumar-478316378"><kbd><img src="https://api.iconify.design/fa6-brands/linkedin.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> LinkedIn</kbd></a>&nbsp;
-  <a href="mailto:ankitgia336@gmail.com"><kbd><img src="https://api.iconify.design/lucide/mail.svg?color=%233b82f6" width="14" height="14" align="center" alt="" /> Email</kbd></a>
+  <a href="https://youngoat.dev"><kbd><img src="https://api.iconify.design/lucide/globe.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> youngoat.dev</kbd></a>&nbsp;
+  <a href="https://karkhanax.in"><kbd><img src="https://api.iconify.design/lucide/factory.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> karkhanax.in</kbd></a>&nbsp;
+  <a href="https://photowalagift.online"><kbd><img src="https://api.iconify.design/lucide/gift.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> photowalagift.online</kbd></a>&nbsp;
+  <a href="https://invent.kde.org/youngoat"><kbd><img src="https://api.iconify.design/simple-icons/kde.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> KDE Invent</kbd></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ankit-kumar-478316378"><kbd><img src="https://api.iconify.design/fa6-brands/linkedin.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> LinkedIn</kbd></a>&nbsp;
+  <a href="mailto:ankitgia336@gmail.com"><kbd><img src="https://api.iconify.design/lucide/mail.svg?color=%233b82f6" width="14" height="14" align="absmiddle" alt="" /> Email</kbd></a>
 </p>
 
 </div>
 
 ---
 
-### <img src="https://api.iconify.design/lucide/orbit.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> Commit Galaxy
-
-<p align="center">
-  <a href="https://github.com/youngoat911">
-    <img src="https://raw.githubusercontent.com/youngoat911/youngoat911/output/galaxy.svg" width="100%" alt="Contribution galaxy: every day of the last year is a star on a rotating spiral arm, brighter stars mean more commits, and the best day collapses into a black hole" />
-  </a>
-</p>
-
-<p align="center"><sub>Each star is one day of the last year. The core is a year ago and the rim is today. Brighter stars mean more commits, and the best day collapses into a <b>black hole</b>. Rebuilt twice a day by a GitHub Action.</sub></p>
-
----
-
-### <img src="https://api.iconify.design/lucide/git-merge.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> Open Source
+### <img src="https://api.iconify.design/lucide/git-merge.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> Open Source
 
 #### [Kdenlive](https://invent.kde.org/multimedia/kdenlive) &nbsp;<kbd>KDE · C++ / Qt</kbd> &nbsp;<kbd>11 merged changes</kbd>
 
@@ -60,7 +48,7 @@ Linux observability platform that explains why a machine is slow and what happen
 
 ---
 
-### <img src="https://api.iconify.design/lucide/rocket.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> Featured Work
+### <img src="https://api.iconify.design/lucide/rocket.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> Featured Work
 
 #### [Pinakin](https://github.com/youngoat911/pinakin) &nbsp;<kbd>Rust · Wayland</kbd> &nbsp;[<samp>v0.1.0</samp>](https://github.com/youngoat911/pinakin/releases/tag/v0.1.0)
 
@@ -84,7 +72,7 @@ Online store for laser-engraved trophies, mementos and corporate gifts, delivere
 
 ---
 
-### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> Client Websites
+### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> Client Websites
 
 | Site | Built for |
 | --- | --- |
@@ -95,7 +83,7 @@ Online store for laser-engraved trophies, mementos and corporate gifts, delivere
 
 ---
 
-### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> More Projects
+### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> More Projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -110,19 +98,7 @@ Online store for laser-engraved trophies, mementos and corporate gifts, delivere
 
 ---
 
-### <img src="https://api.iconify.design/lucide/wrench.svg?color=%233b82f6" width="20" height="20" align="center" alt="" /> Toolbox
-
-| Area | Tools |
-| --- | --- |
-| **Languages** | <img src="https://api.iconify.design/simple-icons/rust.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Rust &nbsp; <img src="https://api.iconify.design/simple-icons/cplusplus.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;C++ &nbsp; <img src="https://api.iconify.design/simple-icons/python.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Python &nbsp; <img src="https://api.iconify.design/simple-icons/typescript.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;TypeScript &nbsp; <img src="https://api.iconify.design/simple-icons/javascript.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;JavaScript &nbsp; <img src="https://api.iconify.design/lucide/database.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;SQL |
-| **Web** | <img src="https://api.iconify.design/simple-icons/react.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;React &nbsp; <img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Next.js &nbsp; <img src="https://api.iconify.design/simple-icons/nodedotjs.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Node.js &nbsp; <img src="https://api.iconify.design/simple-icons/express.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Express &nbsp; <img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Tailwind CSS &nbsp; <img src="https://api.iconify.design/simple-icons/threedotjs.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Three.js &nbsp; <img src="https://api.iconify.design/simple-icons/socketdotio.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Socket.IO |
-| **Data** | <img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;PostgreSQL &nbsp; <img src="https://api.iconify.design/simple-icons/mongodb.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;MongoDB &nbsp; <img src="https://api.iconify.design/simple-icons/sqlite.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;SQLite &nbsp; <img src="https://api.iconify.design/simple-icons/prisma.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Prisma |
-| **Systems** | <img src="https://api.iconify.design/simple-icons/linux.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Linux &nbsp; <img src="https://api.iconify.design/simple-icons/wayland.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Wayland &nbsp; <img src="https://api.iconify.design/simple-icons/qt.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Qt &nbsp; <img src="https://api.iconify.design/simple-icons/gstreamer.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;GStreamer &nbsp; <img src="https://api.iconify.design/simple-icons/docker.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;Docker &nbsp; <img src="https://api.iconify.design/simple-icons/githubactions.svg?color=%233b82f6" width="16" height="16" align="center" alt="" />&nbsp;GitHub Actions |
-
----
-
 <p>
-  <img src="https://api.iconify.design/lucide/compass.svg?color=%233b82f6" width="16" height="16" align="center" alt="" /> Project Admin, Social Winter of Code (Pinakin)<br/>
-  <img src="https://api.iconify.design/lucide/trophy.svg?color=%233b82f6" width="16" height="16" align="center" alt="" /> 2nd place, Boot-Up Hackathon (DevLup Labs, IIT Jodhpur)<br/>
-  <img src="https://api.iconify.design/lucide/briefcase.svg?color=%233b82f6" width="16" height="16" align="center" alt="" /> <b>Open to internships</b> in systems, open source and full-stack: <a href="mailto:ankitgia336@gmail.com">ankitgia336@gmail.com</a>
+  <img src="https://api.iconify.design/lucide/compass.svg?color=%233b82f6" width="16" height="16" align="absmiddle" alt="" /> Project Admin, Social Winter of Code (Pinakin)<br/>
+  <img src="https://api.iconify.design/lucide/trophy.svg?color=%233b82f6" width="16" height="16" align="absmiddle" alt="" /> 2nd place, Boot-Up Hackathon (DevLup Labs, IIT Jodhpur)
 </p>
