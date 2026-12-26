@@ -58,7 +58,7 @@ I'm the **Project Admin** for Pinakin in **Social Winter of Code (SWOC)**.
 
 <sub><samp>Rust · Tokio · Wayland · D-Bus portals · GStreamer · MCP · Tauri</samp></sub>
 
-#### KarkhanaX &nbsp;<kbd>Co-founder &amp; CTO</kbd> &nbsp;[<samp>live</samp>](https://karkhanax.in)
+#### KarkhanaX &nbsp;<kbd>Production </kbd> &nbsp;[<samp>live</samp>](https://karkhanax.in)
 
 The manufacturing brand of Sudeep Industries, our family's fabrication works in Jhunjhunu, Rajasthan. I built the website, which sells laser-cut metal decor and furniture, takes quote requests for laser cutting, bending, welding and powder coating, and tracks orders.
 
