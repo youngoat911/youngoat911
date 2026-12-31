@@ -72,29 +72,12 @@ Online store for laser-engraved trophies, mementos and corporate gifts, delivere
 
 ---
 
-### <img src="https://api.iconify.design/lucide/briefcase.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> Client Websites
-
 | Site | Built for |
 | --- | --- |
 | **[Rajasthan Entrepreneurship Forum](https://www.rajasthanentrepreneurshipforum.in/)** | A network linking startups, MSMEs, investors and institutions across Rajasthan |
 | **[Trigonal Foundation](https://www.trigonalfoundation.in/)** | A foundation building entrepreneurial ecosystems, starting in Southern Rajasthan |
 | **[Kuldeep Singh Shekhawat](https://www.kuldeepshekhawat.in/)** | Life coach, NLP mentor and author of *Awaken the Inner Warrior* |
 | **[Heeralal Meena](https://www.hlmeena.in/)** | Master Life Coach based in Udaipur |
-
----
-
-### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%233b82f6" width="20" height="20" align="absmiddle" alt="" /> More Projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Texter](https://github.com/youngoat911/Texter)** | VS Code extension that turns PDFs into text or Markdown, with OCR for scans and maths | TypeScript · PDF.js · Tesseract.js |
-| **[FreshScan](https://github.com/youngoat911/freshscan)** | Estimates produce freshness from gas, temperature and humidity sensors plus Gemini image analysis | React · Node.js · Socket.IO · Arduino |
-| **[BrinX](https://github.com/youngoat911/BrinX-new)** | Campus task exchange with bidding, proof review and reputation (team project) | Node.js · Express · MongoDB |
-| **[EduMEasy](https://github.com/youngoat911/edumeasy_site)** | Storefront for maths labs and kits sold to schools | React · Express · PostgreSQL · Prisma |
-| **[EduMEasy Camp](https://github.com/youngoat911/summercamp-edumeasy)** | Gamified algebra camp for Classes 6–10 with XP, leaderboards and enrolment | React · Express · MongoDB |
-| **[Virtual Lab](https://github.com/youngoat911/virtual_lab)** | School science experiments with 3D simulations in English and Hindi | TypeScript · React · Three.js |
-| **[Von Neumann Arch](https://github.com/youngoat911/von-neumaan_arch)** | Interactive 3D view of the CPU fetch-decode-execute cycle | Next.js · Three.js · Zustand |
-| **[WhatChat](https://github.com/youngoat911/WhatChat)** | Room-based real-time chat | React · Node.js · Socket.IO |
 
 ---
 
